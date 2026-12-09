@@ -2,11 +2,10 @@
 <!-- <img align="center" src="https://raw.githubusercontent.com/n4ver/n4ver/master/assets/ep10-cingray.gif" height="256" /> </img> -->
 
 <!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=n4ver&label=Profile views&color=0e75b6&style=flat" alt="n4ver" /> </p> -->
-
+- Professional Team Fortress 2 player ([Liquipedia](https://liquipedia.net/teamfortress/N4ver))
 - 23 Years Old, currently pursuing a BEng in **Information Engineering & Media** @ NTU.
 - **Cybersecurity & Digital Forensics** Graduate from Ngee Ann Polytechnic
 - I like reading up on number theory, doing CTFs and (casual) competitive programming.
-- I'm currently on exchange at TUM for the Winter Semester 26/27
 - My portfolio can be found **[here](http://www.n4ver.xyz/)**
 
 ### Projects
@@ -14,9 +13,10 @@
 - **[Tao](https://github.com/n4ver/Tao)** – a file manager for incoming downloads, written in Rust.
 - **[nav.tf](https://github.com/n4ver/nav.tf)** – a full-stack web app (Python) for ingesting, analyzing and visualizing Team Fortress 2 competitive match logs.
 - **[N4TV](https://github.com/n4ver/N4TV)** – a lightweight logs.tf parser & data display, meant for stream UIs.
-- **[hitman](https://github.com/n4ver/hitman)** – a windows-native video game custom audio asset manager
+- **[hitman](https://github.com/n4ver/hitman)** – a Windows-native video game custom audio asset manager
 
 ### Currently
+- On exchange at TUM!
 - Working toward 1000+ on Codeforces
 - Building a local Resume Editor
 - Learning: Network Performance Analysis & Security
