@@ -7,8 +7,7 @@
 - **Cybersecurity & Digital Forensics** Graduate from Ngee Ann Polytechnic
 - I like reading up on number theory, doing CTFs and (casual) competitive programming.
 - I'm currently on exchange at TUM for the Winter Semester 26/27
-
-- **[My Portfolio](http://www.n4ver.xyz/)**!
+- My portfolio can be found **[here](http://www.n4ver.xyz/)**
 
 <h3 align="left">Connect with me:</h3>
 <a href="https://github.com/n4ver" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="n4ver" height="40" width="40" /></a>
