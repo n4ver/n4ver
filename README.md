@@ -27,40 +27,23 @@
 <a href="https://twitter.com/n4verz" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="n4verz" height="40" width="40" /></a>
 <a href="https://codeforces.com/profile/n4vz" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="n4vz" height="40" width="40" /></a>
 <br />
-<h3 align="left">Languages and Tools:</h3>
+<h3 align="left">Main stack:</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=androidstudio" alt="android" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/>
-  <img src="https://cdn.simpleicons.org/backbonedotjs/0071B5" alt="backbonejs" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=fastapi" alt="fastapi" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=rust,py,js,ts,html,css,git,linux,bash" alt="main stack" height="40"/>
+</p>
+<h3 align="left">Industry:</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,docker,jenkins,postman,cassandra" alt="internship stack" height="40"/>
+</p>
+<h3 align="left">Academic:</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi,mysql,aws,selenium,tensorflow,scikitlearn,unity,androidstudio,anaconda&perline=14" alt="coursework stack" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="mssql" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=selenium" alt="selenium" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> 
-  <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=unity" alt="unity" width="40" height="40"/>
-  <img src="https://skillicons.dev/icons?i=rust" alt="rust" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="mssql" width="40" height="40"/>
 </p>
-
 
 <!-- DEPLOYMENT PAUSED:  
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=n4ver&show_icons=true&locale=en&layout=compact" alt="n4ver" /></p>
